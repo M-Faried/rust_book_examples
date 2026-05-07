@@ -1,6 +1,7 @@
 use std::ops::{Deref, DerefMut};
 
 pub fn ch15_02_ref_deref_traits() {
+    println!("\nch15_02_ref_deref_traits");
     example_1();
     example_2();
     example_3();
